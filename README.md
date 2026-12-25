@@ -1,4 +1,4 @@
-# 214 Radicals - map rmutto
+map rmutto
 
 ![เว็บไซต์ 214 Radicals](map1.png)
 ![เว็บไซต์ 214 Radicals](map.png)
